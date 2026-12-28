@@ -27,11 +27,11 @@ Ask about a store warranty in Spanish. Trace the answer back to the relevant pas
 
 **[Auto AI Setup Unificado](https://github.com/HeberYesid/auto-ai-setup-unificado) · TypeScript / CLI / MCP**
 
-Inspect a codebase, preview the configuration for coding agents and approve changes before the CLI writes files. The integrated edition includes project templates and checks. [Original CLI](https://github.com/HeberYesid/auto-ai-setup)
+Inspect a codebase, preview the configuration for coding agents and approve changes before the CLI writes files. The integrated edition includes project templates and checks.
 
-**[Inventory System](https://github.com/HeberYesid/inventory-system) · React / NestJS / PostgreSQL**
+**[Jobsearch](https://github.com/HeberYesid/jobsearch) · Bun / SQLite**
 
-Follow a sale from the interface to a stock update and the resulting inventory ledger entry.
+Follow a job listing from its first observation to an application, and see how the local workspace keeps its history.
 
 ## 03 / Engineering labs
 
@@ -44,21 +44,11 @@ Follow a sale from the interface to a stock update and the resulting inventory l
 <details>
 <summary>More projects by area</summary>
 
-**Web applications**
+**Web applications** · [Portfolio](https://github.com/HeberYesid/Portfolio-Heber-Daza) · [Code Duel](https://github.com/HeberYesid/code-duel)
 
-[jobsearch](https://github.com/HeberYesid/jobsearch) · [Habit-Flow](https://github.com/HeberYesid/Habit-Flow) · [ecommerce](https://github.com/HeberYesid/ecommerce) · [neobank-frontend](https://github.com/HeberYesid/neobank-frontend) · [Portfolio-Heber-Daza](https://github.com/HeberYesid/Portfolio-Heber-Daza)
+**Tools and automation** · [Updater](https://github.com/HeberYesid/Updater) · [MonitorPC](https://github.com/HeberYesid/MonitorPC) · [Price monitor](https://github.com/HeberYesid/webscraping)
 
-**Tools & automation**
-
-[opencode-worktree](https://github.com/HeberYesid/opencode-worktree) · [Updater](https://github.com/HeberYesid/Updater) · [MonitorPC](https://github.com/HeberYesid/MonitorPC) · [MantenimientoPC](https://github.com/HeberYesid/MantenimientoPC) · [webscraping](https://github.com/HeberYesid/webscraping)
-
-**Prototypes**
-
-[LoanEvaluator](https://github.com/HeberYesid/LoanEvaluator) · [emotion_detector](https://github.com/HeberYesid/emotion_detector) · [code-duel](https://github.com/HeberYesid/code-duel)
-
-**Coursework & training**
-
-[algorithms-java](https://github.com/HeberYesid/algorithms-java) · [software-engineering-java](https://github.com/HeberYesid/software-engineering-java) · [spring-security-auth](https://github.com/HeberYesid/spring-security-auth) · [rest-api-productos](https://github.com/HeberYesid/rest-api-productos) · [springboot-crud](https://github.com/HeberYesid/springboot-crud) · [java-web-servlets](https://github.com/HeberYesid/java-web-servlets) · [frontend-basics](https://github.com/HeberYesid/frontend-basics) · [Certificados](https://github.com/HeberYesid/Certificados)
+**Java labs** · [Algorithms and benchmarks](https://github.com/HeberYesid/algorithms-java) · [Software engineering and testing](https://github.com/HeberYesid/software-engineering-java)
 
 </details>
 
