@@ -25,9 +25,13 @@ I build web apps for teams that work with spreadsheets, documents and approvals.
 
 Ask about a store warranty in Spanish. Trace the answer back to the relevant passages and inspect how the system evaluates its evidence.
 
-**[Auto AI Setup Unificado](https://github.com/HeberYesid/auto-ai-setup-unificado) · TypeScript / CLI / MCP**
+**[Agent Setup CLI](https://github.com/HeberYesid/agent-setup-cli) · TypeScript / CLI / MCP**
 
 Inspect a codebase, preview the configuration for coding agents and approve changes before the CLI writes files. The integrated edition includes project templates and checks.
+
+**[Inventory System](https://github.com/HeberYesid/inventory-system) · React / NestJS / PostgreSQL**
+
+Follow a sale from the interface to a stock update and the resulting inventory ledger entry.
 
 **[Jobsearch](https://github.com/HeberYesid/jobsearch) · Bun / SQLite**
 
