@@ -16,7 +16,7 @@ I build web apps for teams that work with spreadsheets, documents and approvals.
 | Project | What you can explore |
 | --- | --- |
 | **[Sales quoting](casos/cotizaciones.md)** · Prototype | Follow an order from a spreadsheet to an approved PDF and two partial deliveries. [Caso en español →](casos/cotizaciones.md) |
-| **[Aula al Día](casos/aula-al-dia.md)** · Education | See how a teacher records attendance and how each role uses the same data. [React source](https://github.com/HeberYesid/AulaAlDia-frontend) · [Demo](https://aula-al-dia-frontend.vercel.app/) |
+| **[Aula al Día](casos/aula-al-dia.md)** · Education | See how a teacher records attendance and how each role uses the same data. I built the Django REST API with school-level data isolation, role-based access, and audit logs for academic operations. [Django API](https://github.com/HeberYesid/AulaAlDia-backend-public) · [React source](https://github.com/HeberYesid/AulaAlDia-frontend) · [Demo](https://aula-al-dia-frontend.vercel.app/) |
 | **[Investment Tracker](https://github.com/HeberYesid/investment-tracker)** · Personal finance | See how much you invested and how much you gained or lost in COP and USD. [Demo](https://investment-tracker-xi-seven.vercel.app) |
 
 ## 02 / Public code
