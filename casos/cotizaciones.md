@@ -19,6 +19,8 @@ Diseñé un flujo que conserva el importe confirmado y permite consultar el sald
 | Actualizar | Cambiar el precio de catálogo a 20.000 COP | La cotización anterior conserva los 180.000 COP |
 | Cerrar | Despachar las 4 unidades pendientes | El saldo queda en cero |
 
+![Demo con precio de catálogo de 20.000 COP, total aprobado de 180.000 COP y cuatro unidades pendientes](../assets/quoting-demo.png)
+
 ## Cómo lo construí
 
 ```mermaid

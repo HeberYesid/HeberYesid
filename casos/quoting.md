@@ -17,6 +17,8 @@ I designed a quoting workflow for teams that copy the same information between s
 | Change the catalog price to COP 20,000 | The approved total stays at COP 180,000. |
 | Deliver the remaining 4 units | The remaining quantity reaches zero. |
 
+![Demo showing the new COP 20,000 catalog price, the original COP 180,000 approved total and four units remaining](../assets/quoting-demo.png)
+
 ## Implementation
 
 ```mermaid
