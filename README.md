@@ -1,22 +1,24 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/dashboard-header-static.svg">
-  <img src="assets/dashboard-header.svg" alt="Heber Yesid — Full-Stack &amp; AI Engineer. Futuristic system dashboard header. Available for work, Colombia, Systems Engineering student at UDES." width="100%">
+  <img src="assets/dashboard-header.svg" alt="Heber Yesid — Full-stack portfolio banner. Available for work, Colombia, Systems Engineering student at UDES." width="100%">
 </picture>
 
-# Heber Yesid Daza · Full-Stack & AI Engineer
+# Heber Yesid Daza · Full-Stack Developer
 
-I build web apps for teams that work with spreadsheets, documents and approvals. I also build Spanish-language AI assistants that show the sources behind their answers.
+I build full-stack applications with **React, TypeScript and Django**. My projects cover commercial workflows, role-based APIs and Spanish-language AI assistants that cite their sources.
+
+Desarrollo aplicaciones full stack con React, TypeScript y Django. Aquí puedes revisar flujos comerciales, APIs con permisos por rol y asistentes en español con fuentes.
 
 **Colombia · Systems Engineering at UDES · Available for freelance work**
 
-[Discuss a project on LinkedIn](https://www.linkedin.com/in/heberyesid/)  ·  [Portfolio](https://portfolio-heber-dazas-projects.vercel.app/)  ·  [Cotizaciones en español](casos/cotizaciones.md)
+[Discuss a project on LinkedIn](https://www.linkedin.com/in/heberyesid/)  ·  [Portfolio](https://portfolio-heber-dazas-projects.vercel.app/)  ·  [Español](casos/cotizaciones.md)
 
 ## 01 / Products & client work
 
 | Project | What you can explore |
 | --- | --- |
-| **[Sales quoting](casos/cotizaciones.md)** · Prototype | Follow an order from a spreadsheet to an approved PDF and two partial deliveries. [Caso en español →](casos/cotizaciones.md) |
-| **[Aula al Día](casos/aula-al-dia.md)** · Education | See how a teacher records attendance and how each role uses the same data. I built the Django REST API with school-level data isolation, role-based access, and audit logs for academic operations. [Django API](https://github.com/HeberYesid/AulaAlDia-backend-public) · [React source](https://github.com/HeberYesid/AulaAlDia-frontend) · [Demo](https://aula-al-dia-frontend.vercel.app/) |
+| **Sales quoting** · React / TypeScript | Commercial prototype for a company integration. Follow an approved quote through a catalog price change and two deliveries using fictional data. [Interactive demo](https://heberyesid.github.io/HeberYesid/) · [Case study](casos/quoting.md) · [Caso en español](casos/cotizaciones.md) |
+| **[Aula al Día](casos/aula-al-dia.md)** · React / Django REST Framework | See how a teacher records attendance and how each role uses the same data. I built the Django REST API with school-level data isolation, role-based access, and audit logs for academic operations. [Django API](https://github.com/HeberYesid/AulaAlDia-backend-public) · [React source](https://github.com/HeberYesid/AulaAlDia-frontend) · [Demo](https://aula-al-dia-frontend.vercel.app/) |
 | **[Investment Tracker](https://github.com/HeberYesid/investment-tracker)** · Personal finance | See how much you invested and how much you gained or lost in COP and USD. [Demo](https://investment-tracker-xi-seven.vercel.app) |
 
 ## 02 / Public code
@@ -29,9 +31,9 @@ Ask about a store warranty in Spanish. Trace the answer back to the relevant pas
 
 Inspect a codebase, preview the configuration for coding agents and approve changes before the CLI writes files. The integrated edition includes project templates and checks.
 
-**[Inventory System](https://github.com/HeberYesid/inventory-system) · React / NestJS / PostgreSQL**
+**[Inventory System](https://github.com/HeberYesid/inventory-system) · React / TypeScript / NestJS / PostgreSQL**
 
-Follow a sale from the interface to a stock update and the resulting inventory ledger entry.
+Follow a sale from the interface to the stock ledger. [Local demo and tests](https://github.com/HeberYesid/inventory-system/blob/main/README.en.md).
 
 **[Jobsearch](https://github.com/HeberYesid/jobsearch) · Bun / SQLite**
 

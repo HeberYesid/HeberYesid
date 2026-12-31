@@ -1,8 +1,8 @@
-[← Perfil](../README.md) · [Otro caso de estudio](aula-al-dia.md)
+[← Perfil](../README.md) · [English](quoting.md) · [Demo interactiva](https://heberyesid.github.io/HeberYesid/)
 
 # De una hoja de cálculo a un pedido con entregas parciales
 
-**Prototipo comercial · React, TypeScript, SQLite y Cloudflare D1**
+**Prototipo comercial para integración con una empresa · React, TypeScript, SQLite y Cloudflare D1**
 
 Una empresa vende diez unidades, entrega seis y cambia el precio del catálogo al día siguiente. ¿Qué importe debe aparecer en el documento original? ¿Cuántas unidades quedan por entregar?
 
@@ -37,12 +37,11 @@ El panel permite revisar errores antes de importar. La API local y el Worker reu
 
 Separé el borrador de la aprobación para que una persona pueda revisar condiciones y precios antes de emitir documentos. Si un mensaje necesita intervención manual, el flujo automatizado puede pausarse.
 
-## Qué comprobaría en una demostración
+## Qué puedes comprobar en la demo pública
 
-- Repetir una solicitud y comprobar que el sistema detecta el duplicado.
 - Intentar despachar cinco unidades cuando quedan cuatro y comprobar que el saldo se conserva.
-- Comparar el documento aprobado antes y después de cambiar el catálogo.
+- Cambiar el precio del catálogo y comprobar que el total aprobado sigue en 180.000 COP.
 
-El proyecto incluye pruebas de importes históricos, aprobación, duplicados y entregas parciales. Para medir el impacto en un piloto, compararía el tiempo entre solicitud y aprobación, las correcciones por documento y las diferencias de despacho con el proceso anterior. Aún no hay resultados de producción verificados.
+La demo pública simula la aprobación, el cambio de precio y las entregas en el navegador. El escenario empieza con un artículo ya importado. La importación de Excel, la emisión de documentos y la integración con mensajería pertenecen al prototipo.
 
 **¿Tu equipo vuelve a escribir los mismos datos en Excel, PDF y pedidos?** [Cuéntame cómo prepara una cotización](https://www.linkedin.com/in/heberyesid/).

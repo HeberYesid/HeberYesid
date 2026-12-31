@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo de cotizaciones · Heber Yesid Daza</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #0a0e27; color: #f3f5fb; }
+    body { margin: 0; }
+    main { max-width: 44rem; margin: 3rem auto; padding: 0 1rem; }
+    header, .actions { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
+    header { justify-content: space-between; }
+    a { color: #73ebff; }
+    h1 { margin-bottom: .5rem; font-size: clamp(2rem, 7vw, 3.1rem); }
+    p { line-height: 1.6; color: #d1d9eb; }
+    section { margin: 1.75rem 0; padding: 1.25rem; background: #161d3a; border: 1px solid #3f4c74; border-radius: .75rem; }
+    h2 { margin-top: 0; }
+    dl { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .85rem; margin: 1.25rem 0; }
+    dd { margin: 0; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+    #total { color: #73ebff; }
+    label { display: block; margin: 1rem 0 .4rem; }
+    form { margin-top: .75rem; }
+    input, button { font: inherit; padding: .5rem .75rem; border: 1px solid #7d8db9; border-radius: .35rem; }
+    input { width: 6rem; background: #0a0e27; color: inherit; }
+    button { background: #73ebff; color: #10152b; border-color: transparent; font-weight: 650; cursor: pointer; }
+    button.secondary { background: transparent; color: #f3f5fb; border-color: #7d8db9; }
+    button:disabled, input:disabled { opacity: .55; cursor: default; }
+    :focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+    #status { min-height: 3em; margin-bottom: 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a id="case-link" href="https://github.com/HeberYesid/HeberYesid/blob/main/casos/cotizaciones.md" data-text="caseLink">Caso de estudio</a>
+      <button id="language" class="secondary" lang="en" type="button">English</button>
+    </header>
+    <h1 data-text="title">Cotizador comercial</h1>
+    <p data-text="intro">Aprueba una cotización y registra sus entregas con datos ficticios. La demo se ejecuta en este navegador.</p>
+    <section aria-labelledby="order">
+      <h2 id="order" data-text="order">Artículo 0042 · 10 unidades</h2>
+      <dl>
+        <dt data-text="catalog">Precio de catálogo por unidad</dt><dd id="price">COP 18.000</dd>
+        <dt data-text="approvedTotal">Total aprobado</dt><dd id="total">—</dd>
+        <dt data-text="remaining">Unidades pendientes</dt><dd id="balance">—</dd>
+      </dl>
+      <div class="actions">
+        <button id="approve" type="button" data-text="approve">Aprobar cotización</button>
+        <button id="reprice" class="secondary" type="button" data-text="reprice" disabled>Subir precio del catálogo</button>
+        <button id="reset" class="secondary" type="button" data-text="reset">Reiniciar</button>
+      </div>
+      <form id="delivery">
+        <label for="units" data-text="units">Unidades a entregar</label>
+        <div class="actions">
+          <input id="units" type="number" min="1" step="1" value="6" required disabled>
+          <button id="deliver" type="submit" data-text="deliver" disabled>Registrar entrega</button>
+        </div>
+      </form>
+      <p id="status" role="status">Aprueba la cotización para empezar.</p>
+    </section>
+    <p data-text="walkthrough">Prueba con 6 unidades, luego con 5. Cambia el precio del catálogo y registra las 4 unidades pendientes.</p>
+    <noscript>Activa JavaScript para usar la demo. Enable JavaScript to use the demo.</noscript>
+  </main>
+  <script>
+    const copy = {
+      es: {
+        caseLink: 'Caso de estudio', caseFile: 'cotizaciones.md', title: 'Cotizador comercial',
+        intro: 'Aprueba una cotización y registra sus entregas con datos ficticios. La demo se ejecuta en este navegador.',
+        order: 'Artículo 0042 · 10 unidades', catalog: 'Precio de catálogo por unidad',
+        approvedTotal: 'Total aprobado', remaining: 'Unidades pendientes',
+        approve: 'Aprobar cotización', reprice: 'Subir precio del catálogo', reset: 'Reiniciar',
+        units: 'Unidades a entregar', deliver: 'Registrar entrega',
+        start: 'Aprueba la cotización para empezar.', approved: 'Cotización aprobada. Ya puedes registrar entregas.',
+        repriced: 'Precio de catálogo actualizado. El total aprobado se conserva.',
+        insufficient: 'La entrega supera el saldo pendiente. El saldo se conserva.',
+        delivered: 'Entrega registrada.', completed: 'Última entrega registrada. Pedido completo.',
+        walkthrough: 'Prueba con 6 unidades, luego con 5. Cambia el precio del catálogo y registra las 4 unidades pendientes.'
+      },
+      en: {
+        caseLink: 'Case study', caseFile: 'quoting.md', title: 'Sales quoting',
+        intro: 'Approve a quote and record its deliveries using fictional data. The demo runs in this browser.',
+        order: 'Item 0042 · 10 units', catalog: 'Catalog price per unit',
+        approvedTotal: 'Approved total', remaining: 'Units remaining',
+        approve: 'Approve quote', reprice: 'Raise catalog price', reset: 'Reset',
+        units: 'Units to deliver', deliver: 'Record delivery',
+        start: 'Approve the quote to get started.', approved: 'Quote approved. You can now record deliveries.',
+        repriced: 'Catalog price updated. The approved total stays the same.',
+        insufficient: 'This delivery exceeds the remaining quantity. The balance stays the same.',
+        delivered: 'Delivery recorded.', completed: 'Final delivery recorded. Order complete.',
+        walkthrough: 'Try 6 units, then 5. Change the catalog price and record the last 4 units.'
+      }
+    };
+    const get = (id) => document.getElementById(id);
+    const quantity = 10;
+    const initialPrice = 18000;
+    const raisedPrice = 20000;
+    let language = navigator.language.startsWith('es') ? 'es' : 'en';
+    let price = initialPrice;
+    let approvedTotal = null;
+    let balance = 0;
+    let status = 'start';
+
+    function render() {
+      const text = copy[language];
+      const money = new Intl.NumberFormat(language === 'es' ? 'es-CO' : 'en-US');
+      document.documentElement.lang = language;
+      document.title = text.title + ' · Heber Yesid Daza';
+      document.querySelectorAll('[data-text]').forEach((element) => {
+        element.textContent = text[element.dataset.text];
+      });
+      get('case-link').href = 'https://github.com/HeberYesid/HeberYesid/blob/main/casos/' + text.caseFile;
+      get('language').textContent = language === 'es' ? 'English' : 'Español';
+      get('language').lang = language === 'es' ? 'en' : 'es';
+      get('price').textContent = 'COP ' + money.format(price);
+      get('status').textContent = text[status];
+      const approved = approvedTotal !== null;
+      get('total').textContent = approved ? 'COP ' + money.format(approvedTotal) : '—';
+      get('balance').textContent = approved ? balance : '—';
+      get('approve').disabled = approved;
+      get('reprice').disabled = !approved || price === raisedPrice;
+      get('units').disabled = !approved || balance === 0;
+      get('deliver').disabled = get('units').disabled;
+    }
+
+    get('language').addEventListener('click', () => {
+      language = language === 'es' ? 'en' : 'es';
+      render();
+    });
+    get('approve').addEventListener('click', () => {
+      approvedTotal = price * quantity;
+      balance = quantity;
+      status = 'approved';
+      render();
+    });
+    get('reprice').addEventListener('click', () => {
+      price = raisedPrice;
+      status = 'repriced';
+      render();
+    });
+    get('delivery').addEventListener('submit', (event) => {
+      event.preventDefault();
+      const units = get('units').valueAsNumber;
+      if (units > balance) {
+        status = 'insufficient';
+      } else {
+        balance -= units;
+        status = balance === 0 ? 'completed' : 'delivered';
+      }
+      render();
+    });
+    get('reset').addEventListener('click', () => {
+      price = initialPrice;
+      approvedTotal = null;
+      balance = 0;
+      status = 'start';
+      get('units').value = 6;
+      render();
+    });
+    render();
+  </script>
+</body>
+</html>
